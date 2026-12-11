@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-set REPO_URL=https://github.com/krishna78923/API-POC-personal-.git
+set REPO_URL=https://github.com/krishna78923/DSPOC.git
 
 :: Initialize git repo if not already one
 if not exist ".git" (
